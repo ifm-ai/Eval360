@@ -1,6 +1,10 @@
 # Eval360
 
-LLM evaluation framework that orchestrates VLLM inference jobs on Slurm clusters, grades model outputs, and reports accuracy metrics.
+LLM evaluation framework that orchestrates vLLM inference jobs on Slurm clusters, grades model outputs, and reports accuracy metrics. It is the evaluation framework used for [K2 Horizon](https://ifm.ai/k2/), the family of six open models from the Institute of Foundation Models (IFM) at MBZUAI.
+
+[Models](https://huggingface.co/collections/IFM/k2-horizon) | [Technical report (arXiv 2611.21003)](https://arxiv.org/abs/2611.21003) | [Docs](https://docs.ifm.ai) | [Training: xLLM](https://github.com/ifm-ai/xllm) | [Post-training: RL360](https://github.com/ifm-ai/RL360)
+
+K2 Horizon is not related to Kimi K2 from Moonshot AI.
 
 ## Table of contents
 
@@ -712,4 +716,8 @@ Verify: `python -c "import scheduler.grader; from scheduler.grader import list_g
 
 ---
 
-Result snapshots: [LLM360/eval360-snapshots](https://github.com/LLM360/eval360-snapshots)
+Result snapshots: [LLM360/eval360-snapshots](https://github.com/LLM360/eval360-snapshots) (in the LLM360 GitHub organization; LLM360 is where IFM's open models began, and its work continues at IFM).
+
+## License
+
+Eval360 is released under the [Apache 2.0 License](LICENSE). Bundled components keep their own licenses; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
